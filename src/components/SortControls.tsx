@@ -6,7 +6,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import React from 'react';
-import type { SortConfig, SortField, SortDirection } from '../types/github';
+import type { SortConfig, SortField, } from '../types/github';
 
 interface SortControlsProps {
   config: SortConfig;
@@ -17,10 +17,10 @@ interface SortControlsProps {
 
 // Define options as data (not hardcoded JSX) — easy to add/remove options
 const SORT_OPTIONS: ReadonlyArray<{ field: SortField; label: string }> = [
-  { field: 'stars',   label: '⭐ Stars'   },
-  { field: 'forks',   label: '🍴 Forks'   },
+  { field: 'stars', label: '⭐ Stars' },
+  { field: 'forks', label: '🍴 Forks' },
   { field: 'updated', label: '🕐 Updated' },
-  { field: 'name',    label: '🔤 Name'    },
+  { field: 'name', label: '🔤 Name' },
 ];
 
 export const SortControls: React.FC<SortControlsProps> = ({
